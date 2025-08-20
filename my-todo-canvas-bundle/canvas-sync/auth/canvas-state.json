@@ -1,0 +1,169 @@
+{
+  "cookies": [
+    {
+      "name": "__Host-JSESSIONID",
+      "value": "node07jhxrnkusr14i6r4102g2i2s4248622.node0",
+      "domain": "login.aut.ac.nz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AUT_SHIBBOLETH",
+      "value": "onchao-shib-odc1",
+      "domain": ".login.aut.ac.nz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "trc|DUZIMHI9HOPQY1U86EOU|DAQRAGDYGC8WVXQBPD41",
+      "value": "EP4E74FC859T58KHMMDR",
+      "domain": "api-132e553a.duosecurity.com",
+      "path": "/",
+      "expires": 1790239045.367519,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "hac|DUZIMHI9HOPQY1U86EOU|DAQRAGDYGC8WVXQBPD41",
+      "value": "\"MTc1NTY3OTA1MA==|1755679050|ab285d2f39d68e4e440f1106c34faa23652ed4ac\"",
+      "domain": "api-132e553a.duosecurity.com",
+      "path": "/",
+      "expires": 1790239050.086454,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "fsc|DUZIMHI9HOPQY1U86EOU",
+      "value": "\"RFVaSU1ISTlIT1BRWTFVODZFT1V8ZjM5MjRkZDgtZWYyZi00Nzk4LWIxNjgtZGZiM2Q0YWFhZThlfDdkYzdmYjlmLThhNzQtNGY0Ni04YjAyLTAzMjQ2Y2NlODExZA==|1755679053|3a5b95298f0dd5c1c76964d4e3d05bf4999efd0d\"",
+      "domain": "api-132e553a.duosecurity.com",
+      "path": "/",
+      "expires": 1758271053.429148,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lam|DI1ZYSR42KZRJNX0GYWU|DUZIMHI9HOPQY1U86EOU",
+      "value": "Duo_Push|DPUXANOFF7NHR9C6S750",
+      "domain": "api-132e553a.duosecurity.com",
+      "path": "/",
+      "expires": 1790239053.429352,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__Host-shib_idp_session",
+      "value": "ed82364852d94102c1a81cf331c227f96da28ea2016322e5327179f089a2f503",
+      "domain": "login.aut.ac.nz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "RINGAWERA_BACKEND",
+      "value": "ringawera05",
+      "domain": "login.aut.ac.nz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "last_known_canvas_host",
+      "value": "canvas.aut.ac.nz",
+      "domain": "sso.canvaslms.com",
+      "path": "/",
+      "expires": 1787215054.971871,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "log_session_id",
+      "value": "7045d1654a4e6706d1045b6a523c7d27",
+      "domain": "canvas.aut.ac.nz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_legacy_normandy_session",
+      "value": "k0soou1_iWUR5Ts1dyGhGQ+T6PWX4YfVIvpJCEkqbPIsdNbwKdF4Q4SRU0e3RpDMhT8Q-QpGymJhEUBkS5IBkiWhSmcoCJn7ZcSStQmCw-Oi8ALlBzz2x7vU8xuRGsg62nfCquLb5326vuAH7D_zphtnXk5-gqjXTwvGU-MJ_6XcaLeADpw-nnrqlxxkZzR7iG7HyQC17j5P4V5j2v_FfW4XPh9j-P91KAPEo6qEYSzu0tezDIsbRBDAL56rJOcu4UrFFdL9a_hVwD8Ki3Eml51nJTlcBX-R38kK-Kx7or9AogUKO7o0YACI8HYt84IVrd6tz_JD5yI2lEEcJEgA96iUk2JX-c7e_MexQZFPwjI6_IpcFYx8GVOBsdOTD7vxS4cQhVR72kNju8v8ObxIrWXawt4AHorlMRtI3XsWTeqv1C_fCER26SdJzoz4mEb8xC5Dcx-QEiPKKdWii7kfdoxN0QXt2npoN5PsqfIXqGYHWgMfHKOaERV4OsFQs80Kr2A4DQqIucWHPslzvhf6Z2uwZBHzmv4KFo28TLZGa8_aKTN94kami9cSJlG919_GYAd6mUsFoGTjiHRa3TpcdeoYW-l1z30A7-XcBLuFIMa9xkwFiv7YKCgFCUA3IQ1e_ZVUGLQC58QR462sbTJCYMIGKnhcd9mnQplCK69ARmC0vvT6Opvc-e3x2CNmH47WQDD17Qxp9FMnGKrYdYb8ugOgg4MtlVTPGsvwBefV8QJoktsWPDmVzmVOk4zM6Si_vRwa8yJUORhKuKD0sWO8kE5D3XFUZ7HXjOUaBoMKK1bku0nX3wdtWBi15axDR6fLHdYM7euCHggu1MapyFGKQCq.pmm5-IdBJyGZXAP-qE2iOraupg0.aKWJTw",
+      "domain": "canvas.aut.ac.nz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "canvas_session",
+      "value": "k0soou1_iWUR5Ts1dyGhGQ+T6PWX4YfVIvpJCEkqbPIsdNbwKdF4Q4SRU0e3RpDMhT8Q-QpGymJhEUBkS5IBkiWhSmcoCJn7ZcSStQmCw-Oi8ALlBzz2x7vU8xuRGsg62nfCquLb5326vuAH7D_zphtnXk5-gqjXTwvGU-MJ_6XcaLeADpw-nnrqlxxkZzR7iG7HyQC17j5P4V5j2v_FfW4XPh9j-P91KAPEo6qEYSzu0tezDIsbRBDAL56rJOcu4UrFFdL9a_hVwD8Ki3Eml51nJTlcBX-R38kK-Kx7or9AogUKO7o0YACI8HYt84IVrd6tz_JD5yI2lEEcJEgA96iUk2JX-c7e_MexQZFPwjI6_IpcFYx8GVOBsdOTD7vxS4cQhVR72kNju8v8ObxIrWXawt4AHorlMRtI3XsWTeqv1C_fCER26SdJzoz4mEb8xC5Dcx-QEiPKKdWii7kfdoxN0QXt2npoN5PsqfIXqGYHWgMfHKOaERV4OsFQs80Kr2A4DQqIucWHPslzvhf6Z2uwZBHzmv4KFo28TLZGa8_aKTN94kami9cSJlG919_GYAd6mUsFoGTjiHRa3TpcdeoYW-l1z30A7-XcBLuFIMa9xkwFiv7YKCgFCUA3IQ1e_ZVUGLQC58QR462sbTJCYMIGKnhcd9mnQplCK69ARmC0vvT6Opvc-e3x2CNmH47WQDD17Qxp9FMnGKrYdYb8ugOgg4MtlVTPGsvwBefV8QJoktsWPDmVzmVOk4zM6Si_vRwa8yJUORhKuKD0sWO8kE5D3XFUZ7HXjOUaBoMKK1bku0nX3wdtWBi15axDR6fLHdYM7euCHggu1MapyFGKQCq.pmm5-IdBJyGZXAP-qE2iOraupg0.aKWJTw",
+      "domain": "canvas.aut.ac.nz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "canvas_session",
+      "value": "_6wq8i-6YF05FpVYQGN37w+9mj7PRzW7SOILtQxVIaF5nWjYIPagKiL7LnhrK0Xc-v8PUOpVBE_ESDdMnuVa6iE-5pVPM3INMSEqodYgsq6CeFVpDV9DUqLU_mklt9BdwfS1tQkCXOJNRh0jJb9hJvhgCJneG6WaKjAb9liVJIy7W36zwHmZefsveT3est0GM9nhMeZjWlPt-lMZk3Hugq-z-Uw7z0kw-I06_V4udAEmgW5v-n6z_nQiiSqKvL_wPSJJdJ6U2mVSyX_LL_QvCE4Rte8Bnx9VRoSU-_gOlk0NWIVzJ7O_lFx6zGr8Y25ShlML61a1X1iIYbPPW7QlaYQEc2MEbV09Ao_qj7c4znmjA.17EXvY6DlL5m0IHNOaumzv5o4Tk.aKWJTw",
+      "domain": "a19361-6763861.cluster76.canvas-user-content.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "canvas_session",
+      "value": "lVm8MuqdfJ78jAdIBMaTOA+f3Rc6_JMofV_atvbeFtyaaFC5WOvAPViijtuIkP9n3GfapSUqu7XyomKLXjyBc5MD2jWn0Qp88sTBwhVZ0X11v167gZ28M5CIRM3KIMb2mw83PFT5y071axuD7s6sWrAQTxZCVOjiTnp3zzIvYvtVSEtQ6mlnNFI2nFCHqO7ytPsqMKFM3QSZaUcBMvQl4cJmJQsPTR2Xj7X9KM3AZcPW4eWgkXWvk1r4rYDhApD_HFiMukaOM1tADFw6oWpLPM6DNB4pe0Zk-lJpOQnf6eJVPHkHFuPlDXOtn6aJ_DEVPTXBx3QxHbwsAqHi9HeDKB46VtYmUQhqtRtyZQ2kHN15Q.dJwimzvzck9Fi1okPqy2S-C-tc4.aKWJTw",
+      "domain": "a19361-7045931.cluster76.canvas-user-content.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_csrf_token",
+      "value": "6b5Wsvibv9ry41WQEkVhEeDL4THqLM%2FmsA6YmLLbvzeZy2aKncyLjMOhOaJXMihepPygcqhZtoPEPa33%2F7n6XA%3D%3D",
+      "domain": "canvas.aut.ac.nz",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://api-132e553a.duosecurity.com",
+      "localStorage": [
+        {
+          "name": "DUZIMHI9HOPQY1U86EOU-remember-me",
+          "value": "true"
+        },
+        {
+          "name": "DUZIMHI9HOPQY1U86EOU-remember-me-clicked-date",
+          "value": "1755679051099"
+        }
+      ]
+    }
+  ]
+}
